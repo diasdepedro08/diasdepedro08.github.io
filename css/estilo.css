@@ -1,0 +1,9 @@
+h1, h2{color: rgb(14, 8, 139); text-align: center; text-decoration:underline;}
+p, label, ol, ul, table{color: rgb(0, 0, 0);}
+p{font-size: 16px;}
+table, td, th{background-color: rgb(194, 194, 194); border: 2px solid rgb(14, 8, 139);}
+caption{text-align: left;}
+footer{font-size: 11px;}
+p::first-letter{font-size: 32px;}
+tfoot{color: rgb(199, 0, 0);}
+body{font-family: "Playfair Display", serif;}
